@@ -1,0 +1,65 @@
+name: OS Issue / Bug Report
+description: Report operating system related issues and bugs
+title: "[OS Issue]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an OS issue. Please complete the details below.
+  - type: dropdown
+    id: os_name
+    attributes:
+      label: Operating System
+      description: Which operating system is affected?
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - iOS
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os_version
+    attributes:
+      label: OS Version
+      description: Enter the exact OS version/build
+      placeholder: e.g. Ubuntu 24.04, Windows 11 23H2
+    validations:
+      required: true
+  - type: textarea
+    id: issue_description
+    attributes:
+      label: Issue Description
+      description: Clearly describe the issue or bug
+      placeholder: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps_to_reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: List the exact steps needed to reproduce the issue
+      placeholder: |
+        1. Go to ...
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected Behavior
+      description: What should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: logs_or_screenshots
+    attributes:
+      label: Logs / Screenshots
+      description: Add any relevant logs, screenshots, or error messages
+    validations:
+      required: false
