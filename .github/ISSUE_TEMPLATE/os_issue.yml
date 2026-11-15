@@ -1,4 +1,4 @@
-name: OS Issue / Bug Report
+name: CipherOS Issue / Bug Report
 description: Report operating system related issues and bugs
 title: "[OS Issue]: "
 labels:
@@ -14,12 +14,8 @@ body:
       label: Operating System
       description: Which operating system is affected?
       options:
-        - Windows
-        - macOS
-        - Linux
-        - Android
-        - iOS
-        - Other
+        - CipherOS (Android-based Distribution)
+        - CometOS (Linux-based Desktop Distribution)
     validations:
       required: true
   - type: input
@@ -27,7 +23,7 @@ body:
     attributes:
       label: OS Version
       description: Enter the exact OS version/build
-      placeholder: e.g. Ubuntu 24.04, Windows 11 23H2
+      placeholder: e.g. CipherOS 7.1, CometOS 27.3.1
     validations:
       required: true
   - type: textarea
